@@ -1,0 +1,46 @@
+{
+  "projectType": "custom",
+  "schema": {
+    "primaryField": "label",
+    "fields": [
+      {
+        "key": "label",
+        "label": "Drink",
+        "type": "string",
+        "required": true
+      },
+      {
+        "key": "amount_oz",
+        "label": "Amount (oz)",
+        "type": "number",
+        "required": true,
+        "listDisplay": true
+      },
+      {
+        "key": "type",
+        "label": "Type",
+        "type": "enum",
+        "options": ["Water", "Coffee", "Tea", "Juice", "Other"],
+        "listDisplay": true,
+        "sortable": true
+      },
+      {
+        "key": "date",
+        "label": "Date",
+        "type": "date",
+        "required": true,
+        "sortable": true
+      },
+      {
+        "key": "goal_met",
+        "label": "Daily Goal Met",
+        "type": "checked"
+      },
+      {
+        "key": "notes",
+        "label": "Notes",
+        "type": "text"
+      }
+    ]
+  }
+}
